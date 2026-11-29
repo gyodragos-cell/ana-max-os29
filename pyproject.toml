@@ -3,9 +3,9 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "os29-lab"
-version = "0.1.0"
-description = "ANA MAX OS29: evidence-first operational intelligence, scoped diagnostics and traceable local memory."
+name = "ana-max-os29"
+version = "0.2.1"
+description = "ANA MAX OS29: Local-first operational intelligence layer with bounded MCP tooling, multi-agent continuity, and verified evidence receipts."
 requires-python = ">=3.11"
 dependencies = []
 

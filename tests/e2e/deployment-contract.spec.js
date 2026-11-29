@@ -52,10 +52,14 @@ test("deployment copies only explicit public HTML, never private lab directories
   expect(copyCommand).not.toMatch(/-r\b|\.\.\/|\*|private|memory|logs|\.db/i);
 });
 
-test("public Tower images and evidence page are explicitly deployed", () => {
-  expect(workflow).toContain("cp site/portfolio/assets/tower-original.png site/portfolio/assets/four-terminals.png _site/assets/");
-  for (const asset of ["tower-original.png","four-terminals.png"]) expect(existsSync(resolve(site,"assets",asset))).toBe(true);
+test("public Tower images, architecture diagram, and favicons are explicitly deployed", () => {
+  expect(workflow).toContain("cp site/portfolio/assets/tower-original.png site/portfolio/assets/four-terminals.png site/portfolio/assets/multi-agent-architecture.svg site/portfolio/assets/favicon.ico site/portfolio/assets/favicon.svg _site/assets/");
+  for (const asset of ["tower-original.png", "four-terminals.png", "multi-agent-architecture.svg", "favicon.ico", "favicon.svg"]) {
+    expect(existsSync(resolve(site, "assets", asset)), "missing approved asset " + asset).toBe(true);
+  }
   expect(workflow).toContain("test -s _site/wow.html");
-  const tower = readFileSync(resolve(site,"live.html"),"utf8");
+  expect(workflow).toContain("test -s _site/assets/multi-agent-architecture.svg");
+  expect(workflow).toContain("test -s _site/assets/favicon.ico");
+  const tower = readFileSync(resolve(site, "live.html"), "utf8");
   expect(tower).not.toMatch(/fetch\s*\(|XMLHttpRequest|WebSocket|\/api\/|127\.0\.0\.1|C:\\Users\\|D:\\OS28_MEMORY/);
 });
