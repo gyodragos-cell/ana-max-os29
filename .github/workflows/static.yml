@@ -33,9 +33,13 @@ jobs:
           mkdir -p _site
           cp site/portfolio/index.html site/portfolio/live.html site/portfolio/cv.html site/portfolio/core.html site/portfolio/start-here.html site/portfolio/wow.html _site/
           mkdir -p _site/assets
-          cp site/portfolio/assets/tower-original.png site/portfolio/assets/four-terminals.png _site/assets/
+          cp -r site/portfolio/assets/* _site/assets/
+          cp site/portfolio/favicon.ico _site/favicon.ico || true
+          cp site/portfolio/assets/favicon.svg _site/favicon.svg || true
           test -s _site/wow.html
           test -s _site/start-here.html
+          test -s _site/assets/multi-agent-architecture.svg
+          test -s _site/assets/favicon.ico
       - name: Upload approved site artifact
         uses: actions/upload-pages-artifact@v3
         with:

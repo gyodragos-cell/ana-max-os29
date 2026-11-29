@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="16" fill="#101720"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="#34d399" stroke-width="2.5" stroke-opacity="0.8"/>
+  <polygon points="32,10 50,20 50,44 32,54 14,44 14,20" fill="none" stroke="#eac090" stroke-width="2" stroke-dasharray="3,2"/>
+  <text x="32" y="40" font-family="Segoe UI, -apple-system, sans-serif" font-size="22" font-weight="900" fill="#34d399" text-anchor="middle" letter-spacing="-1">29</text>
+</svg>
