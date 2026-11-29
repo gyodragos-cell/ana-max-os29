@@ -42,3 +42,7 @@ screenshots/
 node_modules/
 playwright-report/
 test-results/
+
+# Local artifact copies (not part of portfolio source)
+site/assets/
+site/favicon.ico
