@@ -3,7 +3,7 @@ import re
 from pathlib import Path
 import pytest
 
-REPO_ROOT = Path(r"C:\Users\bily\Documents\Codex\2026-11-29\actualizare-obligatorie-f-r-ollama-i\work\release-history")
+REPO_ROOT = Path(__file__).resolve().parents[1]
 PORTFOLIO_DIR = REPO_ROOT / "site" / "portfolio"
 ASSETS_DIR = PORTFOLIO_DIR / "assets"
 WORKFLOW_FILE = REPO_ROOT / ".github" / "workflows" / "static.yml"
