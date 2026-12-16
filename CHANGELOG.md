@@ -3,7 +3,7 @@
 ## [0.2.1] - 2026-11-29 — Multi-Agent Operational Continuity & Hardened QA
 
 ### Added
-- **4-Agent Operational Ecosystem Attribution:** Explicit recognition of the heterogeneous collective collaborating on shared SQLite memory (`os29.db`): Dragos (Architect & Operator), Antigravity / Gemini (Runtime & Recovery), ChatGPT GPT-6.2 (Reasoning & Diagnosis), Codex (CLI & Codebase Refactoring), and Qwen2.5-Coder 7B (Offline / Local Model).
+- **4-Agent Operational Ecosystem Attribution:** Explicit recognition of the heterogeneous collective collaborating on shared SQLite memory (`os29.db`): Dragos (Architect & Operator), Antigravity / Gemini (Runtime & Recovery), ChatGPT (Reasoning & Diagnosis), Codex (CLI & Codebase Refactoring), and Qwen2.5-Coder 7B (Offline / Local Model).
 - **The 5 Pillars of Operational Continuity:** Documented architectural solution for why passive shared memory (RAG/Vector DBs) alone fails without operational continuity guarantees:
   1. Immutable Evidence Receipts (`command` + `exit_code: 0` + `stdout`).
   2. Zero-Context Hash-Chained Handoffs (`work_unit_integrity`).

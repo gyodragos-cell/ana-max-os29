@@ -15,7 +15,7 @@ This dated portfolio release replaces the legacy OS-22 download as the current p
 
 The public portfolio source at commit 6dfe13c5 passed 44 Python tests and 20 Playwright tests in an independently extracted source archive on Windows. The post-merge Python, browser and Pages workflows passed. The release workflow repeats the public checks before publishing.
 
-The November 22 private laboratory experiment reported 433 passing tests, seven targeted regressions and 50 randomized sets of 12 vectors. Local Qwen2.5-Coder 7B contributed a partial patch; GPT-6 corrected one mathematical expression and verified the combined repair. Those historical results are not the current public test counts or evidence of an autonomous repair by Qwen alone.
+The November 22 private laboratory experiment reported 433 passing tests, seven targeted regressions and 50 randomized sets of 12 vectors. Local Qwen2.5-Coder 7B contributed a partial patch; ChatGPT corrected one mathematical expression and verified the combined repair. Those historical results are not the current public test counts or evidence of an autonomous repair by Qwen alone.
 
 The public Tower is static HTML/CSS/JavaScript with simulated controls, historical screenshots and explicitly labeled evidence. It does not operate a visitor's PC, start local services, connect to PC1313 or access private memory. Experimental ONNX retrieval is not shipped as the public Core's retrieval engine. Experience Transfer and controlled with/without-memory benchmarks remain research objectives.
 

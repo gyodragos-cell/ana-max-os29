@@ -16,7 +16,7 @@ It is not another chatbot or a guarantee of bug-free software.
 
 **[See how it works in 60 seconds — English or Romanian](https://gyodragos-cell.github.io/ana-max-os29/start-here.html)**
 
-In a real private lab test, Qwen 7B produced a *partial* code repair and GPT-6
+In a real private lab test, Qwen 7B produced a *partial* code repair and ChatGPT
 corrected one expression. The combined fix passed regression checks. The
 public site explains that distinction instead of claiming perfect autonomy.
 
