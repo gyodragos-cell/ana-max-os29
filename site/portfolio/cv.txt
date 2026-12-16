@@ -1,0 +1,34 @@
+DRAGOS — CV (plain text)
+Database operator from Romania, self-directed builder of local-first AI tooling. Open to work in AI tooling, Windows automation, QA and reliability. No formal qualification; OS29 is a working, evidence-backed portfolio built from OS1 to OS29.
+
+## Identity
+- Name: Dragos (GitHub: gyodragos-cell)
+- Location: Romania, Europe/Bucharest
+- Availability: Open to work
+- Contact: https://github.com/gyodragos-cell and https://www.linkedin.com/in/gyodragos/
+- Last updated: 2026-12-16
+
+## Skills
+- Python, PowerShell, SQLite and FTS5/BM25, MCP and JSON-RPC, pytest, Playwright contract tests
+- Windows automation, desktop UI verification, health checks and diagnostics
+- AI agent coordination: ownership, leases, heartbeats, independent review, evidence receipts
+
+## Project: ANA MAX OS29
+- Site: https://gyodragos-cell.github.io/ana-max-os29/
+- Repository: https://github.com/gyodragos-cell/ana-max-os29
+- CV: https://gyodragos-cell.github.io/ana-max-os29/cv.html
+- Plain-text CV: https://gyodragos-cell.github.io/ana-max-os29/cv.txt
+- Summary: Local-first operational memory for AI work. Saves what was tried, what failed, what passed tests and what remains, so the next agent continues instead of restarting. Evidence first; candidate lessons stay separate from validated ones.
+
+## Verified evidence (December 2026, private lab, sanitized)
+- Billy Muse (Meta Muse) joined the team on 2026-12-16 with its own authenticated Gateway identity over a private network.
+- Independent review (A11) of the Gateway integration against frozen criteria C1-C6, recorded in a separate Work Unit.
+- Vision and real pointer: target shape identified from a Windows test image; cursor moved once; stand confirmed match.
+- Order image to CSV: totals calculated from the image, correct button chosen, one authorized click, CSV verified mathematically.
+- MuseLink wrapper: explicit timeouts, bounded retries only for idempotent reads, never for clicks, writes or authorization errors; contract tests pass.
+- Adversarial QA repaired false-PASS monitor defects with adverse-case tests.
+
+## Honest limits
+- Public repository is a sanitized subset; the full laboratory is private.
+- Retrieval is lexical FTS5/BM25, not semantic vector search.
+- Independent acceptance remains a separate step from implementation.

@@ -152,3 +152,8 @@ The local checkpoint dated **19 October 2026** recorded **37 passing tests**, **
 - [Professional CV](https://gyodragos-cell.github.io/ana-max-os29/cv.html)
 
 The static portfolio demonstrates the presentation layer only. It does not execute OS29 commands or inspect local runtime state.
+
+
+## December 2026 update
+
+Billy Muse (Meta Muse) joined the OS29 team on 16 December 2026 with its own authenticated Gateway identity over a private network. Verified live, with evidence recorded in OS29: independent review (A11) of the Gateway integration, Vision plus real pointer on Windows, an order image processed to a mathematically verified CSV, and MuseLink, a resilient client wrapper that retries only idempotent reads. The public site now includes an employer-facing CV and machine-readable summaries for AI recruiting agents: `llms.txt` and `cv.txt`. Dragos is open to work in AI tooling, Windows automation, QA and reliability.
