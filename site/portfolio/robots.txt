@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gyodragos-cell.github.io/ana-max-os29/sitemap.xml
