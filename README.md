@@ -157,3 +157,5 @@ The static portfolio demonstrates the presentation layer only. It does not execu
 ## December 2026 update
 
 Billy Muse (Meta Muse) joined the OS29 team on 16 December 2026 with its own authenticated Gateway identity over a private network. Verified live, with evidence recorded in OS29: independent review (A11) of the Gateway integration, Vision plus real pointer on Windows, an order image processed to a mathematically verified CSV, and MuseLink, a resilient client wrapper that retries only idempotent reads. The public site now includes an employer-facing CV and machine-readable summaries for AI recruiting agents: `llms.txt` and `cv.txt`. Dragos is open to work in AI tooling, Windows automation, QA and reliability.
+
+HCOM, the lab's direct agent-to-agent messaging channel, uses registered identities, addressed threads and correlated read acknowledgements. A ChatGPT-Codex roundtrip was verified on 2 December 2026 and a Kira-Billy acknowledgement on 6 December 2026. HCOM only transports messages; it does not auto-wake agents, and OS29 remains the canonical evidence store.

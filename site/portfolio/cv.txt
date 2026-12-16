@@ -26,6 +26,7 @@ Database operator from Romania, self-directed builder of local-first AI tooling.
 - Vision and real pointer: target shape identified from a Windows test image; cursor moved once; stand confirmed match.
 - Order image to CSV: totals calculated from the image, correct button chosen, one authorized click, CSV verified mathematically.
 - MuseLink wrapper: explicit timeouts, bounded retries only for idempotent reads, never for clicks, writes or authorization errors; contract tests pass.
+- HCOM direct agent-to-agent messaging: registered identities, addressed threads, numbered events, correlated read acknowledgements. Verified ChatGPT-Codex roundtrip (2026-12-02) and Kira-Billy acknowledgement (2026-12-06). Limit: no auto-wake; OS29 remains canonical proof.
 - Adversarial QA repaired false-PASS monitor defects with adverse-case tests.
 
 ## Honest limits
