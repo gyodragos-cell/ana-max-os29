@@ -10,6 +10,20 @@ OS29 records what an agent tried and what the tests showed. We are working on a 
 
 **How we will check it.** A separate reviewer will match the request, session, version and observed result, then try a valid request ID paired with the wrong result. That case must fail. We plan to publish a reproducible test with synthetic inputs and sanitized evidence. Automatic wake-up and independent end-to-end verification remain unverified.
 
+## Our Roots, Our Gratitude, Our Mission
+
+Our story starts at a command prompt. We learned to set up Windows, get a game running at an internet café and ask for help on mIRC. Sometimes a few lines from a stranger saved us a whole evening. We still remember what that felt like.
+
+Years later, in a modest home lab in Romania, we started building OS29. After a long night of experiments, we wanted the next person at the keyboard to know what we tried, where it failed and how to check the fix. That is why OS29 keeps a record of the work.
+
+Thank you to the teachers, engineers, researchers, developers, artists and open-source contributors who showed us what was possible. We owe just as much to the people who answered questions, reported bugs and patiently explained what we got wrong.
+
+We want technology to bring people together, make learning easier and give people with modest equipment a chance to build. We value peaceful collaboration, honest reporting and independent checks. We are still learning. We hope someone starting today can take what we share and build something better tomorrow.
+
+> **Never forget where we started, who helped us, and why we began.**
+
+[Our ten principles](PHILOSOPHY.md) · [Acknowledgments](ACKNOWLEDGMENTS.md) · [Read our story on the site](https://gyodragos-cell.github.io/ana-max-os29/#our-roots)
+
 ## Explore the public Tower Control V2
 
 **[Open the interactive Tower](https://gyodragos-cell.github.io/ana-max-os29/live.html)** · **[OS28 tool examples](https://gyodragos-cell.github.io/ana-max-os29/live.html#services)** · **[Two AI agents, one real bug](https://gyodragos-cell.github.io/ana-max-os29/wow.html)**

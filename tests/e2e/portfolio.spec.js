@@ -11,6 +11,19 @@ const portfolioSections = [
   "projects"
 ];
 
+test("Our story leads to the principles and acknowledgments", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("link", { name: "Our story", exact: true }).click();
+  await expect(page).toHaveURL(/#our-roots$/);
+  const section = page.locator("#our-roots");
+  await expect(section.getByRole("heading")).toBeInViewport();
+  await expect(section).toContainText("mIRC");
+  await expect(section.locator("blockquote")).toHaveText("Never forget where we started, who helped us, and why we began.");
+  for (const file of ["PHILOSOPHY.md", "ACKNOWLEDGMENTS.md"]) {
+    await expect(section.locator(`a[href="https://github.com/gyodragos-cell/ana-max-os29/blob/main/${file}"]`)).toBeVisible();
+  }
+});
+
 const pageRoutes = ["/", "/live.html", "/cv.html", "/core.html", "/start-here.html", "/wow.html"];
 const viewportWidths = [320, 375, 390, 768, 1024, 1365];
 
