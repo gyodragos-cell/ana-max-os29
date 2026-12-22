@@ -403,4 +403,22 @@ function render(){
 controls[0].onclick=()=>{count=0;playing=false;render();};
 controls[1].onclick=()=>{if(count>=entries.length)count=0;playing=!playing;render();};
 render();
+</script><script>
+/* Loading the display fonts can change the height of sections above the story. */
+(() => {
+  if (!document.fonts) return;
+  const story = document.getElementById("our-roots");
+  const pending = new AbortController();
+  for (const event of ["wheel", "touchmove", "keydown"]) {
+    window.addEventListener(event, () => pending.abort(), { passive: true, signal: pending.signal });
+  }
+  window.addEventListener("load", async () => {
+    await document.fonts.ready;
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    if (!pending.signal.aborted && location.hash === "#our-roots") {
+      story.scrollIntoView({ behavior: "instant", block: "start" });
+    }
+    pending.abort();
+  });
+})();
 </script></body></html>

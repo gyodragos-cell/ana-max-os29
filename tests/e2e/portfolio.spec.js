@@ -24,6 +24,15 @@ test("Our story leads to the principles and acknowledgments", async ({ page }) =
   }
 });
 
+test("the README story link lands on the heading after mobile fonts load", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 568 });
+  await page.goto("/#our-roots");
+  await page.evaluate(() => document.fonts.ready);
+  const title = page.locator("#roots-title");
+  await expect(title).toBeInViewport({ ratio: 0.95 });
+  await expect.poll(() => title.evaluate(el => el.getBoundingClientRect().top)).toBeLessThan(260);
+});
+
 const pageRoutes = ["/", "/live.html", "/cv.html", "/core.html", "/start-here.html", "/wow.html"];
 const viewportWidths = [320, 375, 390, 768, 1024, 1365];
 
