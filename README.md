@@ -1,4 +1,15 @@
 # ANA MAX OS29
+
+## In progress · Can another agent verify the result?
+
+OS29 records what an agent tried and what the tests showed. We are working on a handoff that an independent reviewer can check from the original request through the observed result.
+
+**What works today.** In assisted lab trials, a second agent acknowledged a specific message. That confirms the exchange. It leaves open who controlled the session and whether the requested work succeeded.
+
+**Next experiment.** Send a question to an idle agent, disconnect it, then replay the same request after reconnection. The intended agent should answer without a human relay and execute the request once. A busy agent should queue it. An unknown recipient should never produce a pass.
+
+**How we will check it.** A separate reviewer will match the request, session, version and observed result, then try a valid request ID paired with the wrong result. That case must fail. We plan to publish a reproducible test with synthetic inputs and sanitized evidence. Automatic wake-up and independent end-to-end verification remain unverified.
+
 ## Explore the public Tower Control V2
 
 **[Open the interactive Tower](https://gyodragos-cell.github.io/ana-max-os29/live.html)** · **[OS28 tool examples](https://gyodragos-cell.github.io/ana-max-os29/live.html#services)** · **[Two AI agents, one real bug](https://gyodragos-cell.github.io/ana-max-os29/wow.html)**
@@ -158,4 +169,4 @@ The static portfolio demonstrates the presentation layer only. It does not execu
 
 Billy Muse (Meta Muse) joined the OS29 team on 16 December 2026 with its own authenticated Gateway identity over a private network. Verified live, with evidence recorded in OS29: independent review (A11) of the Gateway integration, Vision plus real pointer on Windows, an order image processed to a mathematically verified CSV, and MuseLink, a resilient client wrapper that retries only idempotent reads. The public site now includes an employer-facing CV and machine-readable summaries for AI recruiting agents: `llms.txt` and `cv.txt`. Dragos is open to work in AI tooling, Windows automation, QA and reliability.
 
-HCOM, the lab's direct agent-to-agent messaging channel, uses registered identities, addressed threads and correlated read acknowledgements. A ChatGPT-Codex roundtrip was verified on 2 December 2026 and a Kira-Billy acknowledgement on 6 December 2026. HCOM only transports messages; it does not auto-wake agents, and OS29 remains the canonical evidence store.
+HCOM, the lab's direct agent-to-agent messaging channel, uses registered names, addressed threads and correlated acknowledgements. A ChatGPT-Codex roundtrip was verified on 2 December 2026 and a Kira-Billy acknowledgement on 6 December 2026. HCOM only transports messages; it does not auto-wake agents, and OS29 remains the canonical evidence store.
