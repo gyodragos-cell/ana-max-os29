@@ -29,6 +29,12 @@ test("homepage navigation points to real sections and portfolio pages", async ({
     await expect(page.locator("#" + id), "missing section #" + id).toHaveCount(1);
   }
 
+  const handoff = page.locator("#handoff-research");
+  await expect(handoff).toBeVisible();
+  await expect(handoff).toContainText("In progress");
+  await expect(handoff).toContainText("independent reviewer");
+  await expect(handoff).toContainText("still unverified");
+
   const internalHrefs = await page.locator('a[href^="#"]').evaluateAll((links) =>
     links.map((link) => link.getAttribute("href")).filter(Boolean)
   );
@@ -84,7 +90,7 @@ test("Tower demo advances, hands off, verifies and resets with no remote request
   await page.locator("#advance").click();
   await expect(page.locator("#owner")).toContainText("Qwen");
   await page.locator("#advance").click();
-  await expect(page.locator("#owner")).toContainText("GPT-6");
+  await expect(page.locator("#owner")).toContainText("ChatGPT");
   await page.locator("#advance").click();
   await expect(page.locator("#gateState")).toHaveText("PASS");
   await page.getByRole("button", {name:"View evidence in Work Units"}).click();
